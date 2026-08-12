@@ -1,0 +1,24 @@
+{   
+    "num_classes": 9,
+    "batch_size": 10,
+    "num_epoch": 200,
+    "lr": 0.0001,
+    "weight_decay": 1e-4,
+    "momentum": 0.95,
+    "train_list": "process/train.txt",
+    "test_list": "process/val.txt",
+
+    "pretrain": {
+        "start": true,
+        "model": "vgg16"
+    },
+
+    "train_model": { 
+        "select" : 0,
+        "model": ["FMANet"]
+    },
+    "save_model": {
+        "save": true,
+        "save_path": "saved"
+    }
+}

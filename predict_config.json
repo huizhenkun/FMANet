@@ -1,0 +1,13 @@
+{   
+    "num_classes": 9,
+    "pre_dir": "predict/yanxin",
+    "img_txt": "process/test.txt",
+    "predict_model": { 
+        "select" : 0,
+        "model": ["FMANet"]
+    },
+    "save_model": {
+        "save": true,
+        "save_path": "saved/"
+    }
+}
